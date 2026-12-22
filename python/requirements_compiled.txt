@@ -505,7 +505,7 @@ docker==7.1.0
     #   testcontainers
 docstring-parser==0.15
     # via yahp
-docutils==0.19
+docutils==0.23.1
     # via -r python/requirements/lint-requirements.txt
 dulwich==0.24.1
     # via comet-ml

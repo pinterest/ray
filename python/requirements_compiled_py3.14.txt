@@ -1128,7 +1128,7 @@ mlflow==3.11.1
     # via
     #   -r python/requirements/ml/py313/core-requirements.txt
     #   -r python/requirements/py313/test-requirements.txt
-mlflow-skinny==3.11.1
+mlflow-skinny==3.18.0
     # via mlflow
 mlflow-tracing==3.11.1
     # via mlflow
